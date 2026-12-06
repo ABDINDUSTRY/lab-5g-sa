@@ -1,0 +1,17 @@
+# Adresses propres à chaque machine (régénérées par mac/00-creer-vms.sh)
+ips.env
+
+# Environnement Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Captures réseau brutes
+captures/
+*.pcap
+
+# Captures d'écran non recadrées et script de démonstration
+docs/brut/
+demo/
+
+.DS_Store
